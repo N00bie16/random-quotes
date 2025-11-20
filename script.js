@@ -4,7 +4,6 @@ const authorText = document.getElementById('author');
 const newQuoteButton = document.getElementById('new-quote');
 const byText = document.getElementById('footer');
 
-// const quotes = 'https://api.api-ninjas.com/v2/randomquotes';
 const quotes = 'https://dummyjson.com/quotes/random';
 
 async function fetchQuote() {
