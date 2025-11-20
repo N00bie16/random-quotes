@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#quote-box {
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+#text {
+    font-weight: 500;
+    font-size: 1.75rem;
+    text-align: center;
+    width: 450px;
+}
+
+#author {
+    font-size: 1.2rem;
+}   
+
+.author-text {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.button {
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#footer{
+    color : #fff;
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 15px;
+}
+
+body,
+#text,
+#author,
+.button,
+#footer {
+  transition: all 0.5s ease;  
+}
